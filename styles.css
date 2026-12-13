@@ -264,6 +264,7 @@ h1 span { color: #ffdc7c; }
   width: 100%;
   aspect-ratio: 16 / 10;
   object-fit: cover;
+  height: auto;
   background: #405d3d;
 }
 .card-caption { min-height: 94px; padding: 16px 17px 18px; }
@@ -403,4 +404,24 @@ footer {
 }
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { scroll-behavior: auto !important; animation: none !important; transition: none !important; }
+}
+
+
+/* Ajustes de pulido: estabilidad visual, foco y pantallas táctiles */
+.world-card { height: 100%; }
+.world-card img { background: linear-gradient(135deg, #405d3d, #253b2b); }
+.world-card:focus-within, .world-card:focus-visible { outline: 3px solid #f5d078; outline-offset: 5px; }
+.chest-button:focus-visible, .open-text:focus-visible, .pixel-button:focus-visible, .close-modal:focus-visible {
+  outline: 3px solid #fff;
+  outline-offset: 5px;
+}
+@media (hover: none) {
+  .world-card:hover, .chest-button:hover, .open-text:hover { transform: none; }
+}
+@media (max-height: 760px) and (min-width: 761px) {
+  .hero { min-height: 760px; }
+  .hero-content { padding-top: 12px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .world-card:hover, .chest-button:hover, .open-text:hover { transform: none; }
 }

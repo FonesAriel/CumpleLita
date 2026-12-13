@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#17251c">
+  <title>Feliz cumpleaños, mi amor ♥</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=Nunito:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="preload" as="image" href="assets/paisaje-minecraft.png">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="sky-glow"></div>
+  <header class="topbar">
+    <div class="pixel-heart">♥</div>
+    <span>UN MUNDO PARA VOS</span>
+    <span class="topbar-right">✦ EDICIÓN CUMPLEAÑOS ✦</span>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-shade"></div>
+      <div class="floating-pixels" aria-hidden="true"></div>
+      <div class="hero-content">
+        <p class="eyebrow">✦ HOY ES UN DÍA ESPECIAL ✦</p>
+        <h1>¡FELIZ<br><span>CUMPLEAÑOS!</span></h1>
+        <p class="subtitle">Mi mundo es más bonito desde que estás en él.</p>
+        <div class="name-tag">♥ MI AMOR ♥</div>
+
+        <div class="chest-area">
+          <p class="chest-hint">Hay un regalo esperándote...</p>
+          <button class="chest-button" id="openChest" aria-label="Abrir el cofre de regalo">
+            <span class="chest-lid"></span>
+            <span class="chest-body"><span class="chest-lock"></span></span>
+            <span class="chest-spark spark-one">✦</span>
+            <span class="chest-spark spark-two">✧</span>
+          </button>
+          <button class="open-text" id="openChestText">[ ABRIR REGALO ]</button>
+        </div>
+        <div class="scroll-cue">BAJÁ PARA EXPLORAR <span>↓</span></div>
+      </div>
+      <div class="grass-edge"></div>
+    </section>
+
+    <section class="memory-section">
+      <div class="section-heading">
+        <span class="small-label">UN PEQUEÑO VIAJE</span>
+        <h2>Un mundo de aventuras</h2>
+        <p>Como en Minecraft, lo mejor no es el lugar al que llegamos,<br> sino con quién compartimos el camino.</p>
+      </div>
+      <div class="world-cards">
+        <article class="world-card">
+          <img loading="lazy" decoding="async" src="./assets/Screenshot_2128.png" alt="Captura oficial de Minecraft: bioma de cerezos">
+          <div class="card-caption"><span>BIOMA: CUMPLEAÑOS</span><strong>Un dia mágico</strong></div>
+        </article>
+        <article class="world-card">
+          <img loading="lazy" decoding="async" src="./assets/Screenshot_2491.png" alt="Captura oficial de Minecraft en el bioma de cerezos">
+          <div class="card-caption"><span>BIOMA: TORRE</span><strong>Una hermosa vista </strong></div>
+        </article>
+        <article class="world-card">
+          <img loading="lazy" decoding="async" src="./assets/Screenshot_624.png" alt="Captura oficial de Minecraft mostrando su mundo de bloques">
+          <div class="card-caption"><span>BIOMA: INICIO</span><strong>Nuestra primera aventura</strong></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="final-note">
+      <div class="pixel-flower">✿</div>
+      <p>PARTIDA GUARDADO</p>
+      <h2>Que comience tu cumpleaños</h2>
+      <p class="final-copy">Ojalá este nuevo año esté lleno de alegría, sueños cumplidos,<br> momentos increíbles y muchísimas razones para sonreír.</p>
+      <div class="heart-line">♥ ♥ ♥</div>
+    </section>
+  </main>
+
+  <footer>HECHO CON ♥, BLOQUES Y MUCHO CARIÑO</footer>
+
+  <div class="modal-backdrop" id="letterModal" aria-hidden="true">
+    <div class="letter-card" role="dialog" aria-modal="true" aria-labelledby="letterTitle">
+      <button class="close-modal" id="closeModal" aria-label="Cerrar">×</button>
+      <div class="letter-icon">✉</div>
+      <p class="letter-kicker">UN MENSAJITO PARA VOS</p>
+      <h2 id="letterTitle">Mi amor ♥</h2>
+      <div class="letter-divider">✦ ━━━━━ ✦</div>
+      <p class="letter-body">¡Feliz cumpleaños, mi amor! ♥<br><br>
+        Espero que hoy tengas un día tan hermoso y especial como vos. Gracias por llenar mis días de alegría y por hacer que cada aventura sea mucho mejor.<br><br>
+        Si la vida fuera Minecraft, te elegiría para construir todos mis mundos, explorar cada paisaje y compartir cada nueva aventura. No importa cuántos bloques tenga que juntar: mi lugar favorito siempre va a ser a tu lado.<br><br>
+        Que nunca te falten motivos para sonreír, sueños por cumplir y ser feliz.<br><br>
+        <strong>Te deseo lo más lindo del mundo. ¡Te amo! ♥</strong>
+      </p>
+      <div class="letter-sign">Tu compañero de aventuras ♥</div>
+      <button class="pixel-button" id="celebrate">¡A CELEBRAR! ✨</button>
+    </div>
+  </div>
+  <div class="toast" id="toast">¡Un nuevo nivel desbloqueado! ♥</div>
+  <script src="script.js"></script>
+</body>
+</html>

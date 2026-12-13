@@ -1,0 +1,22 @@
+PÁGINA DE CUMPLEAÑOS - MINECRAFT ♥ MI AMOR
+
+Cómo abrir:
+1. Descomprimí el ZIP.
+2. Abrí la carpeta minecraft_cumple_mi_amor.
+3. Hacé doble clic en index.html.
+
+Archivos:
+- index.html: estructura y textos.
+- styles.css: diseño adaptable, animaciones y estilos.
+- script.js: cofre interactivo, carta y confeti.
+
+Personalización:
+La dedicatoria está dentro de index.html, en el bloque .letter-body.
+Las imágenes son capturas reales publicadas en el sitio oficial de Minecraft.
+La página necesita conexión a internet para cargar las imágenes y las fuentes.
+
+Para publicarla en GitHub Pages:
+Subí los tres archivos al repositorio y activá GitHub Pages desde Settings > Pages.
+
+FONDO PERSONALIZADO:
+La imagen paisaje-minecraft.png está en la carpeta assets y se usa como fondo de la portada detrás del título de cumpleaños. Conservá esa carpeta al subir el proyecto a GitHub Pages.
